@@ -1,0 +1,39 @@
+/* Custom enhancements on top of Tailwind */
+
+body {
+  background-color: #f3f4f6; /* Tailwind gray-100 */
+}
+
+/* Smooth transitions for cart items */
+.cart-item {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cart-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Quantity input focus style */
+.cart-item input[type="number"]:focus {
+  outline: none;
+  border-color: #2563eb; /* Tailwind blue-600 */
+  box-shadow: 0 0 0 1px #2563eb;
+}
+
+/* Button active state */
+button:active {
+  transform: scale(0.98);
+}
+
+/* Total price emphasis */
+#total-price {
+  color: #16a34a; /* Tailwind green-600 */
+}
+.remove-btn {
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.remove-btn:active {
+  transform: scale(0.95);
+}
